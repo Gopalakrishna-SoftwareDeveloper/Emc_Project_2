@@ -1,0 +1,269 @@
+/*Google fonts*/
+@import url('https://fonts.googleapis.com/css2?family=Bona+Nova+SC:ital,wght@0,400;0,700;1,400&family=Michroma&display=swap');
+
+
+body{
+    margin: auto;
+    background-color: rgb(255, 255, 255);
+}
+
+/*Top Section*/
+.Header{
+    display: flex;
+    justify-content: space-around;
+}
+.Header h1{
+    font-family:"Michroma", sans-serif;
+    color: blueviolet;
+}
+.Header input {
+    width: 350px;
+    height: 45px;
+    margin: 25px;
+    padding: 0 15px;
+    border: 1px solid #888;
+    border-radius: 25px;
+}
+.Header nav{
+    margin: 20px;
+}
+/*Top Section End*/
+
+
+/*2nd Section*/
+.Sec2{
+    padding-left: 12%;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+/*2nd Section End*/
+
+/*3rd Section*/
+.Banner{
+    background-color: blueviolet;
+    font-family: "Michroma", sans-serif;
+    text-align: center;
+    padding: 40px;
+    color: white;
+}
+.Sec3{
+    padding-left: 11%;
+    color: blueviolet;
+}
+/*3rd Section End*/
+
+
+/*4th Section*/
+.card {
+    border: 1px solid #ddd;
+    padding: 15px;
+    min-width: 0;
+    border-radius: 12px;
+    position: relative;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.Course {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin: 0 10%;
+}
+
+.card-image {
+    position: relative;
+}
+
+.card-image img {
+    display: block;
+    border-radius: 8px;
+    max-width: 100%;
+}
+
+.badge {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background-color: #6425b8;
+    color: white;
+    padding: 6px 10px;
+    border-radius: 5px;
+    font-size: 12px;
+}
+
+.Course h3 {
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    margin-top: 15px;
+}
+
+.card p {
+    font-size: 14px;
+    color: #555;
+}
+
+.card h5 {
+    color: blueviolet;
+    font-size: 12px;
+}
+
+/*4th Section End*/
+
+/*End Section*/
+.endcard{
+    display: flex;
+    justify-content: center;
+    font-family:"Michroma", sans-serif;
+    color: blueviolet;
+}
+.end p{
+display: flex;
+    justify-content: center;
+}
+
+/*TABLET RESPONSIVE*/
+
+@media screen and (max-width: 1024px) {
+
+    .Header {
+        justify-content: space-between;
+        align-items: center;
+        padding: 0 5%;
+    }
+
+    .Header h1 {
+        font-size: 25px;
+    }
+
+    .Header input {
+        width: 280px;
+        margin: 15px;
+    }
+
+    .Header nav {
+        margin: 10px;
+    }
+
+    .Sec2 {
+        padding-left: 6%;
+    }
+
+    .Banner {
+        padding: 30px 15px;
+    }
+
+    .Banner h1 {
+        font-size: 28px;
+    }
+
+    .Sec3 {
+        padding-left: 6%;
+    }
+
+    .Course {
+        grid-template-columns: repeat(2, 1fr);
+        margin: 0 6%;
+        gap: 18px;
+    }
+
+    .card-image img {
+        width: 100%;
+        height: 150px;
+        object-fit: contain;
+    }
+}
+
+
+/*MOBILE RESPONSIVE*/
+
+@media screen and (max-width: 767px) {
+
+    /* Header */
+    .Header {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0 5%;
+    }
+
+    .Header h1 {
+        font-size: 22px;
+    }
+
+    .Header nav {
+        margin: 0;
+    }
+
+    .Header nav h2 {
+        font-size: 18px;
+    }
+
+    .Header input {
+        order: 3;
+        width: 100%;
+        height: 40px;
+        margin: 5px 0 15px;
+        box-sizing: border-box;
+    }
+
+    /* Welcome Section */
+    .Sec2 {
+        padding: 10px 5%;
+    }
+
+    .Sec2 h1 {
+        font-size: 25px;
+    }
+
+    .Sec2 p {
+        font-size: 14px;
+    }
+
+    /* Banner */
+    .Banner {
+        padding: 25px 10px;
+    }
+
+    .Banner h1 {
+        font-size: 20px;
+    }
+
+    /* Recommended Section */
+    .Sec3 {
+        padding-left: 5%;
+    }
+
+    .Sec3 h1 {
+        font-size: 22px;
+    }
+
+    /* Course Cards */
+    .Course {
+        grid-template-columns: 1fr;
+        margin: 0 5%;
+        gap: 20px;
+    }
+
+    .card {
+        padding: 12px;
+    }
+
+    .card-image img {
+        width: 100%;
+        height: 170px;
+        object-fit: contain;
+    }
+
+    .Course h3 {
+        font-size: 17px;
+    }
+
+    .card p {
+        font-size: 13px;
+    }
+}
